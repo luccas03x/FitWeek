@@ -13,7 +13,7 @@
 
 ## 📌 Sobre o projeto
 
-O **FitWeek** é um aplicativo para acompanhar a rotina de exercícios. Ele foi criado como projeto da **avaliação A3** no meu primeiro semestre na **Universidade São Judas Tadeu** (2023), por uma equipe de alunos da turma.
+O **FitWeek** é um aplicativo para acompanhar a rotina de exercícios. Ele foi criado como projeto da **avaliação A3** no meu segundo semestre na **Universidade São Judas Tadeu** (2023), por uma equipe de alunos da turma.
 
 O usuário se cadastra com altura, peso, idade e gênero e escolhe um exercício e quantas vezes por semana vai treinar. A partir disso, o FitWeek mostra:
 
