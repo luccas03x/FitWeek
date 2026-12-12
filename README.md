@@ -66,14 +66,14 @@ Para testar, use `carlos@email.com` / `senhacarlos` (usuário) ou `admin` / `adm
 
 ## ▶️ Como executar
 
-**Versão web:** é só abrir o [link do site](https://luccas03x.github.io/A3/). Para rodar localmente, abra o arquivo `docs/index.html` no navegador.
+**Versão web:** é só abrir o [link do site](https://luccas03x.github.io/FitWeek/). Para rodar localmente, abra o arquivo `docs/index.html` no navegador.
 
 **Programa original:** ele precisa de um MySQL rodando na máquina.
 
 1. Instale o **JDK 8 ou superior**, o **Maven** e o **MySQL**.
-2. Crie o banco rodando o script `FitWeek/BancoDados.sql` ou a classe `dbcreate.dbCreate`.
+2. Crie o banco rodando o script `fitweek/BancoDados.sql` ou a classe `dbcreate.dbCreate`.
 3. Confira o usuário e a senha do MySQL em `Main.java`, `Usuario.java` e `dbCreate.java`. O projeto espera o usuário `root` com a senha `RootAdmin123`.
-4. Abra a pasta `FitWeek` na sua IDE e execute a classe `a3.Main`.
+4. Abra a pasta `fitweek` na sua IDE e execute a classe `a3.Main`.
 
 ## 👤 Minha participação
 
@@ -109,7 +109,7 @@ Os dois bugs de cálculo já estão corrigidos na versão web. Os outros pontos 
 |---|---|
 | Emanuel Sobral | [@emanuelsobral](https://github.com/emanuelsobral) |
 | Amanda | [@Amandiques](https://github.com/Amandiques) |
-| Julia Araujo | [@larauujojulia](https://github.com/arauujojulia) |
+| Julia Araujo | [@arauujojulia](https://github.com/arauujojulia) |
 | Luccas Alberto | [@luccas03x](https://github.com/luccas03x) |
 | Felipe Carvalho | [@Carvalho-F5](https://github.com/Carvalho-F5) |
 | Vinicius Viscardi | [@ViniViscas](https://github.com/ViniViscas) |
