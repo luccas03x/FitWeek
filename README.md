@@ -108,7 +108,7 @@ Os dois bugs de cálculo já estão corrigidos na versão web. Os outros pontos 
 | Integrante | GitHub |
 |---|---|
 | Emanuel Sobral | [@emanuelsobral](https://github.com/emanuelsobral) |
-| Amanda | [@Amandiques](https://github.com/Amandiques) |
+| Amanda Rodrigues | [@Amandiques](https://github.com/Amandiques) |
 | Julia Araujo | [@arauujojulia](https://github.com/arauujojulia) |
 | Luccas Alberto | [@luccas03x](https://github.com/luccas03x) |
 | Felipe Carvalho | [@Carvalho-F5](https://github.com/Carvalho-F5) |
