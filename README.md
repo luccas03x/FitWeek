@@ -109,7 +109,7 @@ Os dois bugs de cálculo já estão corrigidos na versão web. Os outros pontos 
 |---|---|
 | Emanuel Sobral | [@emanuelsobral](https://github.com/emanuelsobral) |
 | Amanda Rodrigues | [@Amandiques](https://github.com/Amandiques) |
-| Julia Araujo | @juaraujo |
+| Julia Araujo | [@juaraujo](https://github.com/arauujojulia) |
 | Luccas Alberto | [@luccas03x](https://github.com/luccas03x) |
 | Felipe Carvalho | [@Carvalho-F5](https://github.com/Carvalho-F5) |
 | Vinicius Viscardi | [@ViniViscas](https://github.com/ViniViscas) |
