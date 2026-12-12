@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://luccas03x.github.io/A3/"><b>🔗 Abrir o FitWeek no navegador</b></a>
+  <a href="https://luccas03x.github.io/FitWeek/"><b>🔗 Abrir o FitWeek no navegador</b></a>
 </p>
 
 ---
