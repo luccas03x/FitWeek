@@ -54,7 +54,7 @@ Por isso, anos depois, eu fiz uma **versão web** (pasta `docs/`) que reproduz a
 
 - Os dados ficam salvos no próprio navegador (`localStorage`), no lugar do MySQL
 - Já vem com os mesmos exercícios e usuários de teste do `BancoDados.sql`
-- Os cálculos seguem os do Java, mas com os bugs corrigidos (veja em *O que eu faria diferente hoje*)
+- Os cálculos seguem os do Java, mas com dois bugs corrigidos: o gasto calórico agora usa a altura em centímetros, como pede a fórmula, e o tempo de exercício não dá mais erro quando a frequência é 0
 
 É só abrir o [link do site](https://luccas03x.github.io/FitWeek/). Para rodar localmente, abra o arquivo `docs/index.html` no navegador.
 
@@ -89,19 +89,6 @@ Depois da entrega, eu criei sozinho a **versão web**, para o projeto poder ser 
 - Validação dos formulários (altura, peso, idade, senhas iguais e email repetido)
 - Correção dos cálculos de gasto calórico e de tempo de exercício
 - Layout que também funciona no celular
-
-## 💭 O que eu faria diferente hoje
-
-Olhando para o código Java alguns anos depois, eu mudaria:
-
-- **Senhas e segurança:** as senhas dos usuários ficam no banco em texto puro, e a senha do MySQL está escrita direto no código, em três arquivos. Hoje eu guardaria só o *hash* das senhas (com BCrypt, por exemplo) e leria a configuração do banco de um arquivo ou de variáveis de ambiente.
-- **Cálculo do gasto calórico:** a fórmula de Harris-Benedict usa a altura em centímetros, mas o programa usa a altura em metros. Por isso o resultado sai bem abaixo do real (cerca de 720 kcal em vez de cerca de 1.590 kcal para o usuário de teste). Hoje eu cobriria esses cálculos com testes automatizados (JUnit).
-- **Divisão por zero:** o tempo de exercício por dia é a meta semanal dividida pela frequência. Se a frequência estiver em 0, o cálculo dá erro. Hoje eu validaria esses casos antes de calcular.
-- **Script do banco:** os usuários de teste são inseridos com `exercicioID = 0`, que não existe na tabela de exercícios, e a chave estrangeira recusa o `INSERT`. Além disso, o script cria o banco `A3` e o programa conecta em `a3`, o que só funciona no Windows (no Linux, o MySQL diferencia maiúsculas). O `dbCreate` também tenta conectar no banco antes de criá-lo.
-- **Organização do código:** o `Admin.java` tem mais de mil linhas, misturando tela, regras e SQL, e os dados do usuário ficam em campos `static`, então só existe um usuário por vez na memória. Hoje eu separaria as camadas (telas, regras e acesso ao banco) e usaria objetos de verdade.
-- **Arquivos compilados no repositório:** na versão entregue, os `.class` (a pasta `target/` e alguns dentro de `src/`) foram enviados junto com o código. Na revisão, apaguei esses arquivos e criei um `.gitignore`, mas hoje eu teria ele desde o primeiro commit.
-
-Os dois bugs de cálculo já estão corrigidos na versão web. Os outros pontos são do programa em Java, que ficou como estava, só sem os arquivos compilados.
 
 ## 👥 Equipe
 
