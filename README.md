@@ -99,9 +99,9 @@ Olhando para o código Java alguns anos depois, eu mudaria:
 - **Divisão por zero:** o tempo de exercício por dia é a meta semanal dividida pela frequência. Se a frequência estiver em 0, o cálculo dá erro. Hoje eu validaria esses casos antes de calcular.
 - **Script do banco:** os usuários de teste são inseridos com `exercicioID = 0`, que não existe na tabela de exercícios, e a chave estrangeira recusa o `INSERT`. Além disso, o script cria o banco `A3` e o programa conecta em `a3`, o que só funciona no Windows (no Linux, o MySQL diferencia maiúsculas). O `dbCreate` também tenta conectar no banco antes de criá-lo.
 - **Organização do código:** o `Admin.java` tem mais de mil linhas, misturando tela, regras e SQL, e os dados do usuário ficam em campos `static`, então só existe um usuário por vez na memória. Hoje eu separaria as camadas (telas, regras e acesso ao banco) e usaria objetos de verdade.
-- **Arquivos compilados no repositório:** os `.class` (a pasta `target/` e alguns dentro de `src/`) foram enviados junto com o código. Hoje eu teria um `.gitignore` desde o primeiro commit.
+- **Arquivos compilados no repositório:** na versão entregue, os `.class` (a pasta `target/` e alguns dentro de `src/`) foram enviados junto com o código. Na revisão, apaguei esses arquivos e criei um `.gitignore`, mas hoje eu teria ele desde o primeiro commit.
 
-Os dois bugs de cálculo já estão corrigidos na versão web. Os outros pontos são do programa em Java, que ficou como estava.
+Os dois bugs de cálculo já estão corrigidos na versão web. Os outros pontos são do programa em Java, que ficou como estava, só sem os arquivos compilados.
 
 ## 👥 Equipe
 
