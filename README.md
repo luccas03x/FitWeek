@@ -31,24 +31,6 @@ O sistema tem dois tipos de acesso:
 
 > ⚠️ **Projeto de 2023, mantido como registro.** Foi o meu primeiro projeto da faculdade e o primeiro feito em Java. O código em Java foi preservado como estava na entrega para mostrar o ponto de partida da minha evolução.
 
-## 🖥️ Versão original e versão web
-
-O FitWeek foi entregue como um **programa de desktop em Java**, com a interface em Swing e os dados num banco MySQL. Esse tipo de programa não roda no navegador, então não dava para publicá-lo no GitHub Pages.
-
-Por isso, anos depois, eu fiz uma **versão web** (pasta `docs/`) que reproduz as mesmas telas e regras em HTML, CSS e JavaScript. Ela funciona direto no navegador, sem instalar nada:
-
-- Os dados ficam salvos no próprio navegador (`localStorage`), no lugar do MySQL
-- Já vem com os mesmos exercícios e usuários de teste do `BancoDados.sql`
-- Os cálculos seguem os do Java, mas com os bugs corrigidos (veja em *O que eu faria diferente hoje*)
-
-Para testar, use `carlos@email.com` / `senhacarlos` (usuário) ou `admin` / `admin` (administrador).
-
-<p align="center">
-  <img src="img/original.png" alt="Telas do programa original em Java Swing: login, menu do usuário, dados do usuário e painel do administrador" width="100%">
-  <br>
-  <sub>As telas do programa original, em Java Swing</sub>
-</p>
-
 ## 🛠️ Tecnologias
 
 **Programa original**
@@ -64,11 +46,29 @@ Para testar, use `carlos@email.com` / `senhacarlos` (usuário) ou `admin` / `adm
 - `localStorage` para guardar os dados
 - GitHub Pages para publicar
 
+## 🌐 Versão web
+
+O FitWeek foi entregue como um **programa de desktop em Java**, com a interface em Swing e os dados num banco MySQL. Esse tipo de programa não roda no navegador, então não dava para publicá-lo no GitHub Pages.
+
+Por isso, anos depois, eu fiz uma **versão web** (pasta `docs/`) que reproduz as mesmas telas e regras em HTML, CSS e JavaScript. Ela funciona direto no navegador, sem instalar nada:
+
+- Os dados ficam salvos no próprio navegador (`localStorage`), no lugar do MySQL
+- Já vem com os mesmos exercícios e usuários de teste do `BancoDados.sql`
+- Os cálculos seguem os do Java, mas com os bugs corrigidos (veja em *O que eu faria diferente hoje*)
+
+É só abrir o [link do site](https://luccas03x.github.io/FitWeek/). Para rodar localmente, abra o arquivo `docs/index.html` no navegador.
+
+Para testar, use `carlos@email.com` / `senhacarlos` (usuário) ou `admin` / `admin` (administrador).
+
+<p align="center">
+  <img src="img/original.png" alt="Telas do programa original em Java Swing: login, menu do usuário, dados do usuário e painel do administrador" width="100%">
+  <br>
+  <sub>As telas do programa original, em Java Swing</sub>
+</p>
+
 ## ▶️ Como executar
 
-**Versão web:** é só abrir o [link do site](https://luccas03x.github.io/FitWeek/). Para rodar localmente, abra o arquivo `docs/index.html` no navegador.
-
-**Programa original:** ele precisa de um MySQL rodando na máquina.
+O programa original precisa de um MySQL rodando na máquina.
 
 1. Instale o **JDK 8 ou superior**, o **Maven** e o **MySQL**.
 2. Crie o banco rodando o script `fitweek/BancoDados.sql` ou a classe `dbcreate.dbCreate`.
